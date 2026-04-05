@@ -37,13 +37,50 @@ nav ul li{
     padding: 5px 20px;
 }
 
-section{
+.seccion-1{
     border: 2px solid black;
+    
 }
 
 .imagen{
+    /*padding: 250px;
     
+    border: 2px solid black;*/
+
 }
+
+.seccion-2{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 50px;
+    gap: 20px;
+}
+
+.seccion-2 h4{
+    border: 2px solid black;
+    padding: 20px;
+}
+
+.tarjeta{
+    display: flex;
+    /*border: 2px solid;*/
+    gap: 50px;
+    padding-top: 20px;
+}
+
+.tar{
+    border: 2px solid;
+    padding: 20px;
+    padding-top: 30px;
+}
+
+.tar p{
+    text-align: justify;
+    padding-top: 20px;
+}
+
 
 /*
 footer{
