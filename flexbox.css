@@ -3,7 +3,7 @@
     padding: 0;
 }
 
-body{
+.contenedor{
     display: flex;
     flex-direction: column;
 }
@@ -40,17 +40,22 @@ nav ul li{
 }
 
 .seccion-1{
+    display: flex;
     border: 2px solid black;
-    
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    padding: 10px;
 }
-
+/*
 .imagen{
-    /*padding: 250px;
+    flex: 1;
     
-    border: 2px solid black;*/
-
+    text-align: center;
+    padding-bottom: 200px;
+    padding-top: 200px;
 }
-
+*/
 .seccion-2{
     border: 2px solid black;
     display: flex;
@@ -58,7 +63,6 @@ nav ul li{
     text-align: center;
     padding: 30px 50px;
     gap: 20px;
-    
 }
 
 .seccion-2 h4{
@@ -71,12 +75,14 @@ nav ul li{
     /*border: 2px solid;*/
     gap: 50px;
     padding-top: 20px;
+    flex-wrap: wrap;
 }
 
 .tar{
     border: 2px solid;
     padding: 20px;
     padding-top: 30px;
+    flex: 1;
 }
 
 .tar p{
@@ -91,7 +97,7 @@ footer{
     text-align: center;
     padding: 50px;
     gap: 40px;
-    
+    background-color: whitesmoke;
 }
 
 .busqueda{
@@ -123,6 +129,7 @@ footer{
     text-align: justify;
     padding-right: 80px;
     flex-wrap: wrap;
+    gap: 20px;
 }
 
 .col-pie{
